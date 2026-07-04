@@ -6,7 +6,7 @@ export default function Hero() {
       {/* Avatar + status */}
       <div className="flex items-center gap-5 mb-10 flex-wrap">
         <div className="w-20 h-20 rounded-full border-2 border-zinc-200 dark:border-zinc-800 overflow-hidden flex-shrink-0 bg-zinc-100 dark:bg-zinc-900">
-          <img src={data.avatar} alt="Amal Krishnan" className="w-full h-full object-cover object-[center_25%]" />
+          <img src={data.avatar} alt="Amal Krishnan" className="w-full h-full object-cover object-[center_13%]" />
         </div>
         <div>
           <div className="flex items-center gap-2 mb-1">

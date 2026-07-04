@@ -8,7 +8,7 @@ export const data = {
   phone: "+91 6235636570",
   location: "Kochi, Kerala",
   // 🔁 Replace with your real photo path e.g. "/avatar.jpg"
-  avatar: "/image.jpeg",
+  avatar: "/image2.jpeg",
   about: [
     "MCA graduate and aspiring Software Engineer with hands-on experience in full-stack web development using the MERN stack and Django. I've built and deployed applications involving authentication, REST APIs, and database systems.",
     "I'm driven by a genuine curiosity for problem-solving and clean architecture. Whether it's designing a MongoDB schema, wiring up Express routes, or crafting a responsive React interface — I care about getting the details right.",
